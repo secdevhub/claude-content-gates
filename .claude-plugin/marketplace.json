@@ -1,0 +1,11 @@
+{
+  "name": "secdevhub-content-gates",
+  "owner": { "name": "Secure DevHub", "url": "https://secdevhub.com" },
+  "plugins": [
+    {
+      "name": "content-gates",
+      "source": "./",
+      "description": "Checks a short-form video script and its render before publishing: script lint, script gate, render gate."
+    }
+  ]
+}

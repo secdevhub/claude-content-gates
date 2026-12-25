@@ -1,0 +1,8 @@
+{
+  "name": "content-gates",
+  "version": "0.1.0",
+  "description": "Pre-publish quality gates for short-form and faceless video: a script check, a script gate, and a render gate, so AI-assisted videos are checked before they go live.",
+  "author": { "name": "Secure DevHub", "url": "https://secdevhub.com" },
+  "homepage": "https://github.com/secdevhub/claude-content-gates",
+  "license": "MIT"
+}
